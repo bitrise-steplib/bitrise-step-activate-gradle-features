@@ -18,8 +18,8 @@ github.com/bazelbuild/remote-apis v0.0.0-20260331222004-becdd8f9ff81 h1:vAHLeMHi
 github.com/bazelbuild/remote-apis v0.0.0-20260331222004-becdd8f9ff81/go.mod h1:7Tyi5f5+hG+6LwC0X/G/EjCQS4ZYJUcpY0geSsU2NAw=
 github.com/beevik/etree v1.8.1 h1:MchsAnqPGCGsfQezhwcouHPlAHlcAOqWpyCVZoyWfjU=
 github.com/beevik/etree v1.8.1/go.mod h1:bh4zJxiIr62SOf9pRzN7UUYaEDa9HEKafK25+sLc0Gc=
-github.com/bitrise-io/bitrise-build-cache-cli/v3 v3.24.0 h1:iTEwr4CefNZZu9lnHgpxrdD/0maRfWALMFD54SgUaIc=
-github.com/bitrise-io/bitrise-build-cache-cli/v3 v3.24.0/go.mod h1:Iz9dCvIxyC2fXcmuD47vPLnLCNdXRcXqcyyPw9cqKaE=
+github.com/bitrise-io/bitrise-build-cache-cli/v3 v3.25.0 h1:nnHBQhveIi60UMr7JBUl/dXKYb3Clk6qUNbWX/fX0PQ=
+github.com/bitrise-io/bitrise-build-cache-cli/v3 v3.25.0/go.mod h1:Iz9dCvIxyC2fXcmuD47vPLnLCNdXRcXqcyyPw9cqKaE=
 github.com/bitrise-io/bitrise-plugins-annotations v0.0.0-20250424075238-a72af2229551 h1:0oemhAZPFYob8VGgZt+PsSHGz/rDwEe7TcwnVYZP7tk=
 github.com/bitrise-io/bitrise-plugins-annotations v0.0.0-20250424075238-a72af2229551/go.mod h1:Jd/NQYOook7BPVTg9HGy5xWPrUu0MTQuT/v3r4mv2X8=
 github.com/bitrise-io/go-steputils/v2 v2.0.0-alpha.61 h1:XWyjoBM42lGJRxqfLcXjKJkVw22r5zpM2Vj+3H+sGHY=
